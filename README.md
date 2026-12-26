@@ -3,4 +3,4 @@
 </p>
 
 ### Projects
-- **[kindledashboard.koplugin](https://github.com)** — Minimalist E-Ink desk clock, weather & keyless market dashboard plugin for KOReader.
+- **[kindledashboard.koplugin]([https://github.com](https://github.com/thaitgetit/kindledashboard.koplugin/)** — Minimalist E-Ink desk clock, weather & keyless market dashboard plugin for KOReader.
